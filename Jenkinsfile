@@ -30,10 +30,10 @@ pipeline{
 
 post{
   success{
-    "CI integration completed successfully"
+       echo "CI integration completed successfully"
   }
   failure{
-    "CI integration failed"
+       echo "CI integration failed"
   }
 }
 }
