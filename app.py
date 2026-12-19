@@ -26,4 +26,4 @@ if __name__=="__main__" :
   print("Subtraction",subtract(30,10))
   print("Multiplication:",multiply(5,4))
   print("Executing automated test")
-  unittest.main('argv=['first-arg-is-ignored'],exit=False)
+  unittest.main(argv=['first-arg-is-ignored'],exit=False)
