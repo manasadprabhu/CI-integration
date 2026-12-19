@@ -23,7 +23,7 @@ pipeline{
 
     stage('Run'){
       steps{
-        bat 'python -m app.py'
+        bat 'python app.py'
       }
     }
   }
